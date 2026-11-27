@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bargain Beacon — Black Friday Deal Finder</title>
+  <meta name="description" content="28 real Black Friday 2026 deals, checked today at Amazon, Best Buy, Target, Walmart, Newegg and Disney+. Search, filter and sort by the discount that matters.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1><span class="beacon">◆</span> Bargain Beacon</h1>
+      <p>Black Friday 2026 deals, checked today — not scraped, not sponsored. Every price was read from a named deals source, and every card says when and where it was checked. A green NEW LOW means the lowest price of the season; ROUTINE SALE means the product hits that price most holidays.</p>
+      <p class="meta">28 deals · Amazon · Best Buy · Target · Walmart · Newegg · Disney+ · Prices in USD</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="list-view">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search deals — try “AirPods”, “TV”, “LEGO”…" aria-label="Search deals">
+        <select id="store-select" aria-label="Filter by store"></select>
+        <select id="discount-select" aria-label="Minimum discount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+        <select id="sort-select" aria-label="Sort deals">
+          <option value="discount">Biggest % off first</option>
+          <option value="saved">Biggest $ saved first</option>
+          <option value="verdict">Best verdict first</option>
+          <option value="price-low">Lowest price first</option>
+          <option value="price-high">Highest price first</option>
+        </select>
+      </div>
+      <div id="category-chips" role="group" aria-label="Filter by category"></div>
+      <p id="deal-count"></p>
+      <div id="deals"></div>
+      <div id="top-picks"></div>
+      <div id="compare-strip"></div>
+    </div>
+
+    <div id="detail-view" hidden></div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p id="checked-note"></p>
+      <p>Bargain Beacon is an independent deal finder built for make.fun's Black Friday deal finder bounty. Store names and product names belong to their owners; links go to each store's own search page for the product. No prices are fetched from the network — the deals on this page are the ones our agent checked and wrote into the site.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
